@@ -90,11 +90,12 @@ test("not a reply: the guidance line goes back, no GHL call", async () => {
   assert.match(tg[0].body.text, /reply to a ping to send it/);
 });
 
-test("reply to something without a ref: footer is treated as not a reply", async () => {
-  const { tg, outbound } = await run({ body: update({ reply: "just a note I typed myself" }) });
-  assert.equal(outbound.length, 0);
-  assert.equal(tg.length, 1);
-  assert.match(tg[0].body.text, /reply to a ping to send it/);
+// A reply to a bot message with no ref: footer (a rehearsal gate card, a ping) is a reaction, not
+// a Takeover attempt: the bot stays silent rather than nagging with the guidance line (#1131).
+test("reply to something without a ref: footer: silent, 200, no calls at all", async () => {
+  const { r, fake } = await run({ body: update({ reply: "🚦 gate 2: approve the booking?" }) });
+  assert.equal(r.code, 200);
+  assert.equal(fake.calls.length, 0);
 });
 
 test("GHL refuses the post: the error is echoed back to Rut, still 200", async () => {
