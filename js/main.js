@@ -83,7 +83,11 @@
 
   // Each transition = 1 unit. Total timeline = transitions units.
   // Section scroll height: extra room to read first + last line.
-  if (narrativeSection) narrativeSection.style.height = ((transitions * 100) + 200) + 'vh';
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion && narrativeSection) narrativeSection.classList.add('narrative--static');
+  if (!reduceMotion && narrativeSection) {
+  // 50vh per switch + 100vh to read: about half the old 500vh scroll
+  narrativeSection.style.height = ((transitions * 50) + 100) + 'vh';
 
   const tl = gsap.timeline({
     scrollTrigger: {
@@ -151,6 +155,7 @@
       progressFill.style.width = (self.progress * 100) + '%';
     }
   });
+  } // end narrative (skipped when reduced motion is on)
 
   /* =============================================
      SOLUTION — content slides up, glow pulses
@@ -600,8 +605,16 @@
         running = false;
       }
     }, { threshold: 0.05 });
-    entropyObserver.observe(canvas);
+    // Reduced motion: draw one still frame, no loop
+    if (reduceMotion) { running = true; animate(); running = false; }
+    else entropyObserver.observe(canvas);
   })();
+
+  /* Reduced motion: put every entrance/scroll tween at its end state and drop the scroll links */
+  if (reduceMotion) {
+    gsap.globalTimeline.getChildren(true, true, false).forEach(t => t.progress(1));
+    ScrollTrigger.getAll().forEach(t => t.kill(false));
+  }
 
   /* Yield to browser input queue before forcing layout recalculation */
   setTimeout(() => ScrollTrigger.refresh(), 0);
