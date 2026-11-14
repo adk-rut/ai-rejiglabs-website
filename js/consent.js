@@ -69,7 +69,11 @@
     + '.rl-consent__accept:hover{background:#0044ee}'
     + '.rl-consent__decline{background:none;border:0;color:#6b7280;font-size:13px;cursor:pointer;'
     + 'font-family:inherit;padding:8px 6px;text-decoration:underline}'
-    + '.rl-consent__decline:hover{color:#0a0f1e}';
+    + '.rl-consent__decline:hover{color:#0a0f1e}'
+    // Phones: a slim bar so the first screen stays visible
+    + '@media (max-width:600px){.rl-consent{left:8px;right:8px;bottom:8px;max-width:none;padding:10px 12px;border-radius:12px}'
+    + '.rl-consent__t{display:none}.rl-consent__b{font-size:12px;margin:0 0 8px}'
+    + '.rl-consent__accept{padding:8px 14px;font-size:13px}}';
 
   var style = document.createElement('style');
   style.textContent = css;

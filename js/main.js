@@ -29,6 +29,19 @@
     });
   }
 
+  /* ---- CAPABILITIES: show the four areas first, the rest on request ---- */
+  const capBento = document.querySelector('#capabilities .cap-bento');
+  const capMore = document.getElementById('capMore');
+  if (capBento && capMore) {
+    capBento.classList.add('is-collapsed');
+    capMore.parentElement.hidden = false;
+    capMore.addEventListener('click', () => {
+      capBento.classList.remove('is-collapsed');
+      capMore.parentElement.hidden = true;
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    });
+  }
+
   /* ---- SMOOTH SCROLL ---- */
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {

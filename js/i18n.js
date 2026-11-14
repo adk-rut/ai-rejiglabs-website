@@ -10,7 +10,7 @@
   var SUPPORTED = ['en', 'th', 'ru'];
   var translations = null;
   var _callbacks = [];
-  var FLAGS = { en: '🇬🇧', th: '🇹🇭', ru: '🇷🇺' };
+  var FLAGS = { en: 'EN', th: 'TH', ru: 'RU' };
 
   // Resolve base path from script src
   var scripts = document.querySelectorAll('script[src]');
