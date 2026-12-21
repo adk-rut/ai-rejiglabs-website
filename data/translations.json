@@ -100,9 +100,9 @@
     "ru": "Анализ"
   },
   "process_identify_desc": {
-    "en": "We map how you win, serve, and keep customers, then find where AI saves the most time. No guesswork.",
-    "th": "เราแมปวิธีที่คุณหาลูกค้า ส่งมอบงาน และดูแลลูกค้า แล้วหาจุดที่ AI ช่วยประหยัดเวลาได้มากที่สุด ไม่มีการเดา",
-    "ru": "Мы разбираем, как вы привлекаете, обслуживаете и удерживаете клиентов, и находим, где AI экономит больше всего времени. Без догадок."
+    "en": "We map how you win, serve, and keep customers, then find where AI saves the most time. You get a ranked list of what to build first.",
+    "th": "เราแมปวิธีที่คุณหาลูกค้า ส่งมอบงาน และดูแลลูกค้า แล้วหาจุดที่ AI ช่วยประหยัดเวลาได้มากที่สุด คุณจะได้รายการเรียงลำดับว่าควรสร้างอะไรก่อน",
+    "ru": "Мы разбираем, как вы привлекаете, обслуживаете и удерживаете клиентов, и находим, где AI экономит больше всего времени. Вы получаете список того, что строить в первую очередь."
   },
   "process_develop": {
     "en": "Develop",
@@ -485,9 +485,9 @@
     "ru": "БЕЗОПАСНОСТЬ И ДАННЫЕ"
   },
   "sec_h2": {
-    "en": "Enterprise-grade <em class=\"accent\">by default.</em>",
-    "th": "ระดับองค์กร<em class=\"accent\">ตั้งแต่เริ่มต้น</em>",
-    "ru": "Корпоративный уровень <em class=\"accent\">по умолчанию.</em>"
+    "en": "Your data <em class=\"accent\">stays yours.</em>",
+    "th": "ข้อมูลของคุณ<em class=\"accent\">เป็นของคุณเสมอ</em>",
+    "ru": "Ваши данные <em class=\"accent\">остаются вашими.</em>"
   },
   "sec_sub": {
     "en": "How we handle the thing that matters most: your data and your accounts.",
@@ -3385,5 +3385,15 @@
     "en": "<a href=\"/ai-receptionist-clinic/\">AI receptionist for clinics</a> &middot; <a href=\"https://heybeem.com/\" target=\"_blank\" rel=\"noopener\">Beem, the AI front desk for shops and salons</a>",
     "th": "<a href=\"/ai-receptionist-clinic/\">AI รับสายสำหรับคลินิก</a> &middot; <a href=\"https://heybeem.com/\" target=\"_blank\" rel=\"noopener\">Beem ระบบ AI หน้าร้านสำหรับร้านค้าและซาลอน</a>",
     "ru": "<a href=\"/ai-receptionist-clinic/\">AI-секретарь для клиник</a> &middot; <a href=\"https://heybeem.com/\" target=\"_blank\" rel=\"noopener\">Beem — AI-ресепшн для магазинов и салонов</a>"
+  },
+  "hero_proof": {
+    "en": "Ducky Cutz: 535 bookings in seven weeks",
+    "th": "Ducky Cutz: 535 การจองใน 7 สัปดาห์",
+    "ru": "Ducky Cutz: 535 записей за семь недель"
+  },
+  "cap_more": {
+    "en": "See all we build",
+    "th": "ดูทั้งหมดที่เราสร้าง",
+    "ru": "Всё, что мы делаем"
   }
 }

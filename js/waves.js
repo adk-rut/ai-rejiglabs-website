@@ -257,5 +257,7 @@
       running = false;
     }
   }, { threshold: 0 });
-  heroObserver.observe(container);
+  // Reduced motion: draw one still frame, no loop
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { movePoints(0); drawLines(); }
+  else heroObserver.observe(container);
 })();
