@@ -3,7 +3,7 @@
 .services-wrap { max-width: var(--max); margin: 0 auto; padding: 0 2rem; }
 .services-h1 { font-family: var(--font-head); font-weight: 400; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
 .services-sub { color: var(--text-secondary); font-size: 1.1rem; line-height: 1.7; max-width: 60ch; }
-.services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 3rem; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 3rem; }
 .service-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 1.6rem; display: flex; flex-direction: column; gap: .6rem; }
 .service-card h2 { font-family: var(--font-head); font-weight: 400; font-size: 1.6rem; line-height: 1.1; }
 .service-card p { color: var(--text-secondary); line-height: 1.6; }
