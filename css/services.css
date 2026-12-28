@@ -1,0 +1,23 @@
+/* Services and prices page (/services/, /th/services/) */
+.services { padding: 8rem 0 6rem; }
+.services-wrap { max-width: var(--max); margin: 0 auto; padding: 0 2rem; }
+.services-h1 { font-family: var(--font-head); font-weight: 400; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
+.services-sub { color: var(--text-secondary); font-size: 1.1rem; line-height: 1.7; max-width: 60ch; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 3rem; }
+.service-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 1.6rem; display: flex; flex-direction: column; gap: .6rem; }
+.service-card h2 { font-family: var(--font-head); font-weight: 400; font-size: 1.6rem; line-height: 1.1; }
+.service-card p { color: var(--text-secondary); line-height: 1.6; }
+.service-card__price { margin-top: auto; padding-top: 1rem; color: var(--text-primary); }
+.service-card__price b { font-family: var(--font-head); font-weight: 400; font-size: 1.5rem; }
+.services-pay { border-top: 1px solid var(--border); margin-top: 4rem; padding-top: 3rem; }
+.services-pay h2 { font-family: var(--font-head); font-weight: 400; font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 1.4rem; }
+.services-pay h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: .6rem; }
+.services-pay p { color: var(--text-secondary); line-height: 1.7; max-width: 60ch; }
+.services-pay dl { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.6rem; margin: 1rem 0 1.4rem; }
+.services-pay dt { color: var(--text-secondary); }
+.services-pay dd { color: var(--text-primary); }
+.services-order { margin-top: 2.4rem; }
+@media (max-width: 760px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .services-wrap { padding: 0 1.25rem; }
+}
