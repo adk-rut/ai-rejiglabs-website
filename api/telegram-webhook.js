@@ -44,6 +44,11 @@ export default async function handler(req, res) {
 
   const text = String(message.text || "").trim();
   const conversationId = String(message.reply_to_message?.text || "").match(/ref: (\w+)/)?.[1];
+  // A reply to a message with no ref: footer (a rehearsal gate card, a ping) is not a Takeover
+  // attempt; stay silent rather than answer it with the guidance line (#1131).
+  if (message.reply_to_message && !conversationId) {
+    return res.status(200).json({ ok: true, ignored: "no ref" });
+  }
   if (!text || !conversationId) {
     await tgSend(GUIDANCE);
     return res.status(200).json({ ok: true, guidance: true });

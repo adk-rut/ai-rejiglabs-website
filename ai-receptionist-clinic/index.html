@@ -66,7 +66,7 @@
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai&display=swap" rel="stylesheet"></noscript>
 
-  <link rel="stylesheet" href="/css/style.css?v=5">
+  <link rel="stylesheet" href="/css/style.css?v=6">
   <style>
     /* Clinic bento: one row (voice + chat) on desktop only. css/style.css stacks #capabilities .cap-bento below 761px. */
     @media (min-width: 761px) { #capabilities .cap-bento--clinic { grid-template-areas: "voice voice chat"; } }
@@ -226,6 +226,7 @@
     <!-- LIVE WIDGETS: reuses the homepage #capabilities bento kit (dark cells, scoped CSS vars) -->
     <section class="encap" id="capabilities" style="padding-top:0">
       <div class="wrap">
+        <h2 class="sr-only">What it does</h2>
         <div class="cap-bento cap-bento--clinic">
 
           <article class="cap-cell c-voice">

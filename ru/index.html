@@ -74,7 +74,7 @@
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai&display=swap" rel="stylesheet"></noscript>
 
-  <link rel="stylesheet" href="/css/style.css?v=5">
+  <link rel="stylesheet" href="/css/style.css?v=6">
 
   <!-- Vercel Web Analytics -->
   <script>window.va=window.va||function(){(window.vai=window.vai||[]).push(arguments);};</script>
@@ -272,11 +272,11 @@
       <button data-book class="nav__cta"><span data-i18n="nav_cta">Записаться на звонок</span> <span>›</span></button>
     </div>
     <details class="nav__lang-picker">
-      <summary aria-label="Change language">🇬🇧</summary>
+      <summary aria-label="Change language">EN</summary>
       <div class="nav__lang">
-        <button data-lang="en" class="active">🇬🇧 English</button>
-        <button data-lang="th">🇹🇭 ไทย</button>
-        <button data-lang="ru">🇷🇺 Русский</button>
+        <button data-lang="en" class="active">English</button>
+        <button data-lang="th">ไทย</button>
+        <button data-lang="ru">Русский</button>
       </div>
     </details>
     <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
@@ -307,7 +307,8 @@
         <p class="eyebrow" data-i18n="hero_eyebrow">ПАРТНЁР ПО ВНЕДРЕНИЮ AI · ТАИЛАНД И ВЕСЬ МИР</p>
         <h1 class="hero__h1" data-i18n-html="hero_h1">AI, который работает<br><em class="accent">внутри вашего бизнеса.</em></h1>
         <p class="hero__sub" data-i18n="hero_sub">Находим, где AI экономит вам время и деньги, встраиваем его в ваши текущие инструменты и обучаем команду им управлять.</p>
-        <button data-book class="btn"><span class="btn__text" data-i18n="hero_btn">Записаться на звонок</span><span class="btn__hover"><span data-i18n="hero_btn">Записаться на звонок</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="btn__fill"></span></button>
+        <button data-book class="btn btn--filled"><span class="btn__text" data-i18n="hero_btn">Записаться на звонок</span><span class="btn__hover"><span data-i18n="hero_btn">Записаться на звонок</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="btn__fill"></span></button>
+        <p class="hero__proof"><a href="/case-studies/duckycutz" data-i18n="hero_proof">Ducky Cutz: 535 записей за семь недель</a></p>
       </div>
       <div class="hero__trusted">
         <p class="eyebrow" data-i18n="hero_trusted">МЫ РАБОТАЛИ С</p>
@@ -322,6 +323,7 @@
 
     <!-- SCROLL NARRATIVE -->
     <section class="narrative" id="narrative">
+      <noscript><style>.narrative{height:auto}.narrative__sticky,.narrative__inner{position:static;height:auto}.narrative__line{position:static;opacity:1;padding:2rem}</style></noscript>
       <div class="narrative__sticky">
         <div class="narrative__inner">
           <p class="narrative__line" data-narrative><span data-i18n="narrative_1">Вы знаете, что AI — это будущее. Подписались на инструменты. Посмотрели демо.</span></p>
@@ -369,7 +371,7 @@
             </div>
             <div class="process__text">
               <h3><span data-i18n="process_identify">Анализ</span> <em class="accent">›</em></h3>
-              <p data-i18n="process_identify_desc">Мы разбираем, как вы привлекаете, обслуживаете и удерживаете клиентов, и находим, где AI экономит больше всего времени. Без догадок.</p>
+              <p data-i18n="process_identify_desc">Мы разбираем, как вы привлекаете, обслуживаете и удерживаете клиентов, и находим, где AI экономит больше всего времени. Вы получаете список того, что строить в первую очередь.</p>
             </div>
           </div>
         </div>
@@ -597,6 +599,7 @@
             </div>
           </a>
         </div>
+        <div class="cap-more" hidden><button type="button" class="btn" id="capMore"><span class="btn__text" data-i18n="cap_more">Всё, что мы делаем</span><span class="btn__fill"></span></button></div>
       </div>
     </section>
 
@@ -625,7 +628,7 @@
     <section class="encap" id="security">
       <div class="sec-head">
         <p class="eyebrow" data-i18n="sec_eyebrow">БЕЗОПАСНОСТЬ И ДАННЫЕ</p>
-        <h2 data-i18n-html="sec_h2">Корпоративный уровень <em class="accent">по умолчанию.</em></h2>
+        <h2 data-i18n-html="sec_h2">Ваши данные <em class="accent">остаются вашими.</em></h2>
         <p data-i18n="sec_sub">Как мы обращаемся с самым важным: вашими данными и аккаунтами.</p>
       </div>
       <div class="wrap">

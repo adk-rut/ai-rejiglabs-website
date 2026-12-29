@@ -54,8 +54,8 @@
   }
 
   var css = '.rl-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;'
-    + 'max-width:440px;margin:0 auto;background:#fff;color:#0a0f1e;border:1px solid rgba(0,51,204,.15);'
-    + 'border-radius:14px;box-shadow:0 12px 40px rgba(0,20,80,.18);padding:20px 20px 18px;'
+    + 'max-width:340px;margin:0;background:#fff;color:#0a0f1e;border:1px solid rgba(0,51,204,.15);'
+    + 'border-radius:14px;box-shadow:0 12px 40px rgba(0,20,80,.18);padding:14px 16px 12px;'
     + 'font-family:"Instrument Sans",system-ui,sans-serif;transform:translateY(8px);opacity:0;'
     + 'transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s ease}'
     + '.rl-consent.in{transform:translateY(0);opacity:1}'
@@ -69,7 +69,11 @@
     + '.rl-consent__accept:hover{background:#0044ee}'
     + '.rl-consent__decline{background:none;border:0;color:#6b7280;font-size:13px;cursor:pointer;'
     + 'font-family:inherit;padding:8px 6px;text-decoration:underline}'
-    + '.rl-consent__decline:hover{color:#0a0f1e}';
+    + '.rl-consent__decline:hover{color:#0a0f1e}'
+    // Phones: a slim bar so the first screen stays visible
+    + '@media (max-width:600px){.rl-consent{left:8px;right:8px;bottom:8px;max-width:none;padding:10px 12px;border-radius:12px}'
+    + '.rl-consent__t{display:none}.rl-consent__b{font-size:12px;margin:0 0 8px}'
+    + '.rl-consent__accept{padding:8px 14px;font-size:13px}}';
 
   var style = document.createElement('style');
   style.textContent = css;

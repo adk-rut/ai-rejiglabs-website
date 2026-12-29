@@ -21,7 +21,6 @@ const LANGS = [{ code: 'th', dir: 'th' }, { code: 'ru', dir: 'ru' }];
 // src produces the clean URL /<lang>/<dir>/.  Add a page by appending here.
 const PAGES = [
   { src: 'index.html', seoTitle: 'seo_title', seoDesc: 'seo_desc' },
-  { src: 'ai-chatbot/index.html', seoTitle: 'seo_title_chatbot', seoDesc: 'seo_desc_chatbot' },
   { src: 'about/index.html', seoTitle: 'seo_title_about', seoDesc: 'seo_desc_about' },
 ];
 
